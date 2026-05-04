@@ -1,0 +1,15 @@
+#!/usr/bin/env php
+<?php
+
+/**
+ * MySQL to PDO Migrator — CLI Entry Point
+ */
+
+require __DIR__ . '/../vendor/autoload.php';
+
+use Symfony\Component\Console\Application;
+use Neuraldev\MysqlToPdo\Command\MigrateCommand;
+
+$app = new Application('MySQL to PDO Migrator', '0.1.0');
+$app->add(new MigrateCommand());
+$app->run();
